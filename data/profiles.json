@@ -1,0 +1,715 @@
+[
+  {
+    "id": "amara-osei",
+    "name": "Amara Osei",
+    "title": "Climate Risk Analyst",
+    "bio": "Quantitative analyst specialising in physical and transition climate risk modelling for financial institutions across Sub-Saharan Africa and Europe.",
+    "fullBio": "Amara is a climate risk specialist with 7 years of experience embedding TCFD-aligned climate scenario analysis into portfolio stress-testing frameworks for Tier 1 banks. She led the integration of NGFS scenarios into credit risk models covering $4.2bn in loan portfolios, identifying concentration risks in fossil-fuel exposed sectors. Her work bridges quantitative finance and climate science, with expertise in Python-based climate analytics and geospatial risk mapping. Amara holds an MSc in Climate Change Finance from King's College London and is a certified FRM.",
+    "location": "London, UK",
+    "region": "Europe",
+    "esgDomain": "Climate Risk",
+    "experienceLevel": "Senior",
+    "skills": ["TCFD", "NGFS Scenarios", "Python", "R", "Climate VaR", "Scope 1-3", "GIS", "Bloomberg ESG", "SQL"],
+    "frameworks": ["TCFD", "ISSB", "CSRD"],
+    "impactAreas": ["Mitigation", "Adaptation"],
+    "industries": ["Finance", "Energy"],
+    "featured": true,
+    "joinedDate": "2024-03-01",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=AmaraOsei&backgroundColor=d1fae5",
+    "links": {
+      "portfolio": "https://example.com/amara-osei",
+      "linkedin": "https://linkedin.com/in/amara-osei",
+      "github": "https://github.com/amara-osei"
+    },
+    "experience": [
+      {
+        "role": "Senior Climate Risk Analyst",
+        "organization": "HSBC Global Banking",
+        "startYear": 2021,
+        "endYear": "Present",
+        "description": "Leading TCFD scenario analysis and climate stress testing across a $50bn corporate loan portfolio."
+      },
+      {
+        "role": "Climate Risk Associate",
+        "organization": "PwC Sustainability",
+        "startYear": 2018,
+        "endYear": 2021,
+        "description": "Delivered climate risk assessments for 15+ financial institutions across EMEA."
+      },
+      {
+        "role": "Junior Analyst",
+        "organization": "Carbon Trust",
+        "startYear": 2017,
+        "endYear": 2018,
+        "description": "Supported carbon footprint assessments and Scope 3 data collection for FTSE 100 companies."
+      }
+    ],
+    "projects": [
+      {
+        "title": "NGFS Scenario Integration for Credit Portfolio",
+        "description": "Developed Python-based climate scenario analysis tool integrating NGFS 2023 scenarios into a bank's credit risk engine.",
+        "outcome": "Identified £850m in high climate-risk exposures; informed board risk appetite statement.",
+        "tags": ["NGFS", "Python", "Credit Risk", "TCFD"]
+      },
+      {
+        "title": "Physical Risk Heatmap — African Infrastructure Debt",
+        "description": "GIS-based flood and drought risk overlay across a $1.2bn infrastructure debt portfolio in West Africa.",
+        "outcome": "Enabled targeted asset resilience investments saving an estimated $40m in stranded asset losses.",
+        "tags": ["GIS", "Physical Risk", "Africa", "Infrastructure"]
+      }
+    ]
+  },
+  {
+    "id": "lars-eriksson",
+    "name": "Lars Eriksson",
+    "title": "ESG Consultant",
+    "bio": "Strategic ESG advisor helping Nordic corporations navigate CSRD disclosure requirements and build investor-grade sustainability reporting.",
+    "fullBio": "Lars is a seasoned ESG consultant with 10+ years advising Nordic multinationals on materiality assessments, double materiality under CSRD, and GRI/ESRS-aligned reporting. He has guided 30+ companies through their first TCFD reports and supported 8 IPO sustainability prospectuses. Lars is a sought-after speaker at Nordic Sustainable Finance conferences and contributes to EFRAG technical working groups on ESRS sector standards. He holds an MBA from Stockholm School of Economics and a GRI Certified Sustainability Professional credential.",
+    "location": "Stockholm, Sweden",
+    "region": "Europe",
+    "esgDomain": "ESG Reporting",
+    "experienceLevel": "Principal",
+    "skills": ["CSRD", "ESRS", "GRI Standards", "Double Materiality", "TCFD", "ISSB", "Stakeholder Engagement", "Power BI", "Excel"],
+    "frameworks": ["GRI", "TCFD", "ISSB", "CSRD", "SASB"],
+    "impactAreas": ["Mitigation", "Just Transition"],
+    "industries": ["Finance", "Manufacturing", "Energy"],
+    "featured": true,
+    "joinedDate": "2024-01-10",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=LarsEriksson&backgroundColor=dbeafe",
+    "links": {
+      "portfolio": "https://example.com/lars-eriksson",
+      "linkedin": "https://linkedin.com/in/lars-eriksson-esg"
+    },
+    "experience": [
+      {
+        "role": "Principal ESG Consultant",
+        "organization": "Deloitte Sustainability",
+        "startYear": 2019,
+        "endYear": "Present",
+        "description": "Lead ESG reporting transformation engagements across Nordics and DACH regions."
+      },
+      {
+        "role": "Senior Sustainability Advisor",
+        "organization": "Sustainalytics",
+        "startYear": 2015,
+        "endYear": 2019,
+        "description": "ESG research and ratings coverage for 200+ European companies."
+      },
+      {
+        "role": "CSR Analyst",
+        "organization": "Volvo Group",
+        "startYear": 2013,
+        "endYear": 2015,
+        "description": "Supported annual sustainability reporting and supplier ESG assessments."
+      }
+    ],
+    "projects": [
+      {
+        "title": "CSRD Readiness Program — Nordic Retailer",
+        "description": "Full ESRS double materiality assessment and gap analysis for a €3bn revenue retailer with 12,000 employees.",
+        "outcome": "Board-approved sustainability strategy aligned with ESRS E1, E5, S1, and G1 topics.",
+        "tags": ["CSRD", "ESRS", "Double Materiality", "Retail"]
+      },
+      {
+        "title": "Integrated ESG Dashboard",
+        "description": "Built Power BI ESG reporting dashboard consolidating 40+ KPIs from ERP and HR systems.",
+        "outcome": "Reduced annual report preparation time by 60%; improved data accuracy for audit.",
+        "tags": ["Power BI", "Data Integration", "GRI", "Reporting"]
+      }
+    ]
+  },
+  {
+    "id": "priya-nair",
+    "name": "Priya Nair",
+    "title": "Sustainable Finance Specialist",
+    "bio": "Structuring green bonds, sustainability-linked loans and blended finance instruments for emerging market infrastructure projects.",
+    "fullBio": "Priya is a sustainable finance professional with deep expertise in green and social bond structuring, second-party opinions, and blended finance for climate-vulnerable developing nations. She has structured over $2.8bn in labelled green instruments across energy, water, and transport sectors in South and Southeast Asia. Priya led the issuance of India's first sovereign green bond advisory mandate and is a certified Climate Bonds Initiative Approved Verifier. She holds an MA in Development Economics from the London School of Economics.",
+    "location": "Singapore",
+    "region": "Asia Pacific",
+    "esgDomain": "Sustainable Finance",
+    "experienceLevel": "Senior",
+    "skills": ["Green Bond Principles", "Climate Bonds Standard", "ICMA", "Blended Finance", "SDG Mapping", "Financial Modelling", "Excel", "Bloomberg"],
+    "frameworks": ["GRI", "ISSB", "SBTi", "PRI"],
+    "impactAreas": ["Mitigation", "Adaptation", "Water Security"],
+    "industries": ["Finance", "Infrastructure", "Energy"],
+    "featured": true,
+    "joinedDate": "2024-02-14",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=PriyaNair&backgroundColor=dcfce7",
+    "links": {
+      "portfolio": "https://example.com/priya-nair",
+      "linkedin": "https://linkedin.com/in/priya-nair-sf"
+    },
+    "experience": [
+      {
+        "role": "Senior Sustainable Finance Specialist",
+        "organization": "Asian Development Bank",
+        "startYear": 2020,
+        "endYear": "Present",
+        "description": "Structuring green bond issuances and climate finance facilities for sovereign and sub-sovereign borrowers."
+      },
+      {
+        "role": "ESG Capital Markets Associate",
+        "organization": "Standard Chartered Bank",
+        "startYear": 2017,
+        "endYear": 2020,
+        "description": "Executed 15+ green and sustainability-linked bond transactions across Asia Pacific."
+      },
+      {
+        "role": "Climate Finance Analyst",
+        "organization": "UNFCCC GCF",
+        "startYear": 2015,
+        "endYear": 2017,
+        "description": "Assessed climate finance proposals under the Green Climate Fund accreditation framework."
+      }
+    ],
+    "projects": [
+      {
+        "title": "India Sovereign Green Bond Advisory",
+        "description": "Led advisory for India's inaugural sovereign green bond, including framework development and CBI verification.",
+        "outcome": "Oversubscribed 8x; benchmark transaction setting precedent for Asian sovereign green issuances.",
+        "tags": ["Sovereign Green Bond", "India", "CBI", "Blended Finance"]
+      },
+      {
+        "title": "Philippines Climate Resilience SLL",
+        "description": "Structured $400m sustainability-linked loan for Philippine infrastructure fund with flood resilience KPIs.",
+        "outcome": "First SLL in Southeast Asia linked to physical climate adaptation metrics.",
+        "tags": ["SLL", "Philippines", "Adaptation", "Infrastructure"]
+      }
+    ]
+  },
+  {
+    "id": "tobias-mueller",
+    "name": "Tobias Müller",
+    "title": "Carbon Markets Expert",
+    "bio": "Designing voluntary and compliance carbon market strategies, MRV systems, and Article 6 project pipelines for energy transition assets.",
+    "fullBio": "Tobias specialises in carbon project development, MRV system design, and navigating the Article 6 Paris Agreement carbon markets framework. He has developed over 30 Gold Standard and Verra VCS carbon projects across renewable energy, cookstoves, and REDD+ in Africa and Asia, generating 8.5m+ verified carbon credits. Tobias is a Verra Approved Validator/Verifier and sits on the Integrity Council for the Voluntary Carbon Market technical committee. He holds an MSc in Environmental Science from ETH Zurich.",
+    "location": "Zurich, Switzerland",
+    "region": "Europe",
+    "esgDomain": "Carbon Markets",
+    "experienceLevel": "Principal",
+    "skills": ["Article 6", "Verra VCS", "Gold Standard", "REDD+", "MRV", "Carbon Accounting", "GIS", "Python", "Excel"],
+    "frameworks": ["GRI", "SBTi", "CDP"],
+    "impactAreas": ["Mitigation", "Biodiversity", "Just Transition"],
+    "industries": ["Energy", "Agriculture", "Public Sector"],
+    "featured": false,
+    "joinedDate": "2024-04-05",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=TobiasMueller&backgroundColor=fef9c3",
+    "links": {
+      "portfolio": "https://example.com/tobias-mueller",
+      "linkedin": "https://linkedin.com/in/tobias-mueller-carbon",
+      "github": "https://github.com/tobias-carbon"
+    },
+    "experience": [
+      {
+        "role": "Principal Carbon Markets Advisor",
+        "organization": "South Pole",
+        "startYear": 2018,
+        "endYear": "Present",
+        "description": "Leading Article 6 project pipeline development and ITMO transaction structuring."
+      },
+      {
+        "role": "Carbon Project Developer",
+        "organization": "Wildlife Works Carbon",
+        "startYear": 2015,
+        "endYear": 2018,
+        "description": "Developed REDD+ projects across East Africa, managing community benefit sharing agreements."
+      },
+      {
+        "role": "MRV Analyst",
+        "organization": "SGS Group",
+        "startYear": 2013,
+        "endYear": 2015,
+        "description": "Third-party verification of Gold Standard renewable energy projects in India and Kenya."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Kenya Cookstoves Article 6 Pipeline",
+        "description": "Structured the first Article 6.2 bilateral transaction between Kenya and Switzerland under a cookstoves program generating 2m ITMOs annually.",
+        "outcome": "First operationalized Article 6 deal in East Africa; ITMO price premium of 35% vs voluntary market.",
+        "tags": ["Article 6", "Cookstoves", "Kenya", "ITMOs"]
+      },
+      {
+        "title": "Amazon REDD+ Digital MRV Platform",
+        "description": "Built satellite-based MRV system using Sentinel-2 imagery and Python for real-time deforestation monitoring.",
+        "outcome": "Reduced monitoring costs by 70%; enabled monthly carbon credit issuance vs annual cycle.",
+        "tags": ["REDD+", "Remote Sensing", "Python", "MRV"]
+      }
+    ]
+  },
+  {
+    "id": "keiko-tanaka",
+    "name": "Keiko Tanaka",
+    "title": "Climate Data Scientist",
+    "bio": "Building machine learning models for climate physical risk quantification, flood inundation mapping, and ESG data quality scoring.",
+    "fullBio": "Keiko is a climate data scientist who builds quantitative models at the intersection of climate science and financial risk. Her work focuses on downscaling CMIP6 climate projections for asset-level physical risk scoring, flood inundation modelling using digital elevation models, and NLP-based ESG disclosure quality assessment. She contributed to the IPCC AR6 technical review and maintains several open-source climate analytics Python libraries. Keiko holds a PhD in Atmospheric Physics from the University of Tokyo and completed a postdoc at MIT Joint Program on the Science and Policy of Global Change.",
+    "location": "Tokyo, Japan",
+    "region": "Asia Pacific",
+    "esgDomain": "Climate Data & Analytics",
+    "experienceLevel": "Senior",
+    "skills": ["Python", "PyTorch", "scikit-learn", "CMIP6", "GIS", "QGIS", "SQL", "R", "Tableau", "NLP", "Pandas", "NetCDF"],
+    "frameworks": ["TCFD", "ISSB"],
+    "impactAreas": ["Adaptation", "Mitigation"],
+    "industries": ["Finance", "Technology", "Energy"],
+    "featured": true,
+    "joinedDate": "2024-01-20",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=KeikoTanaka&backgroundColor=e0f2fe",
+    "links": {
+      "portfolio": "https://example.com/keiko-tanaka",
+      "linkedin": "https://linkedin.com/in/keiko-tanaka-climate",
+      "github": "https://github.com/keiko-tanaka"
+    },
+    "experience": [
+      {
+        "role": "Lead Climate Data Scientist",
+        "organization": "Moody's Climate Solutions",
+        "startYear": 2022,
+        "endYear": "Present",
+        "description": "Building physical climate risk scoring models covering 600m+ global assets."
+      },
+      {
+        "role": "Research Scientist",
+        "organization": "Four Twenty Seven",
+        "startYear": 2019,
+        "endYear": 2022,
+        "description": "Developed proprietary climate analytics for sovereign and corporate physical risk ratings."
+      },
+      {
+        "role": "Postdoctoral Researcher",
+        "organization": "MIT Climate Policy",
+        "startYear": 2017,
+        "endYear": 2019,
+        "description": "Researched integrated assessment models for climate-economy interactions."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Global Asset-Level Flood Risk Scoring",
+        "description": "CMIP6-based flood inundation model covering 600m+ geo-referenced assets across 200 countries at 100m resolution.",
+        "outcome": "Deployed in Moody's ESG Score product used by 400+ institutional investors.",
+        "tags": ["CMIP6", "Flood Risk", "Python", "GIS", "Machine Learning"]
+      },
+      {
+        "title": "ESG Disclosure NLP Quality Scorer",
+        "description": "BERT-based NLP model that scores ESG report completeness and greenwashing signals across 5,000+ corporate reports.",
+        "outcome": "Open-sourced with 3,200 GitHub stars; adopted by 3 ESG rating agencies.",
+        "tags": ["NLP", "BERT", "Python", "ESG Reporting", "Open Source"]
+      }
+    ]
+  },
+  {
+    "id": "fatima-al-rashidi",
+    "name": "Fatima Al-Rashidi",
+    "title": "Net Zero Strategist",
+    "bio": "Designing science-based net zero strategies, SBTi targets, and decarbonisation roadmaps for GCC energy companies and sovereign wealth funds.",
+    "fullBio": "Fatima is a net zero strategy specialist who helps energy majors, petrochemical companies, and sovereign wealth funds in the GCC region develop credible science-based decarbonisation pathways. She has led SBTi corporate net zero target-setting engagements for 20+ organisations and designed net zero transition plans compliant with the UK Transition Plan Taskforce framework. Fatima previously worked in upstream oil & gas before transitioning to climate strategy, giving her unique credibility in the MENA energy sector. She holds an MBA from INSEAD and a BEng in Chemical Engineering from Imperial College London.",
+    "location": "Dubai, UAE",
+    "region": "Middle East & Africa",
+    "esgDomain": "Net Zero Strategy",
+    "experienceLevel": "Principal",
+    "skills": ["SBTi", "Net Zero", "Decarbonisation Roadmaps", "Scope 1-3", "PCAF", "Transition Finance", "Excel", "Tableau", "GHG Protocol"],
+    "frameworks": ["SBTi", "TCFD", "GRI", "CDP"],
+    "impactAreas": ["Mitigation", "Just Transition"],
+    "industries": ["Energy", "Finance", "Manufacturing"],
+    "featured": true,
+    "joinedDate": "2024-02-28",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=FatimaAlRashidi&backgroundColor=d1fae5",
+    "links": {
+      "portfolio": "https://example.com/fatima-al-rashidi",
+      "linkedin": "https://linkedin.com/in/fatima-alrashidi-netzero"
+    },
+    "experience": [
+      {
+        "role": "Director, Net Zero Strategy",
+        "organization": "Boston Consulting Group",
+        "startYear": 2020,
+        "endYear": "Present",
+        "description": "Leading climate strategy and energy transition practices across MENA and South Asia."
+      },
+      {
+        "role": "Senior Sustainability Advisor",
+        "organization": "ADNOC",
+        "startYear": 2016,
+        "endYear": 2020,
+        "description": "Developed ADNOC's first corporate GHG inventory and methane reduction strategy."
+      },
+      {
+        "role": "Process Engineer",
+        "organization": "Shell",
+        "startYear": 2012,
+        "endYear": 2016,
+        "description": "Upstream LNG operations; energy efficiency and flaring reduction programs."
+      }
+    ],
+    "projects": [
+      {
+        "title": "GCC Sovereign Wealth Fund Net Zero 2050 Roadmap",
+        "description": "Designed net zero investment strategy for a $600bn AUM sovereign fund, covering portfolio decarbonisation, green infrastructure allocation, and PCAF-aligned financed emissions.",
+        "outcome": "Board-approved $50bn green and transition asset allocation framework through 2030.",
+        "tags": ["SWF", "Net Zero", "PCAF", "SBTi", "Transition Finance"]
+      },
+      {
+        "title": "MENA Petrochemical SBTi Target Setting",
+        "description": "Led SBTi Corporate Net Zero Standard target validation for a $15bn petrochemical company, including full Scope 3 category analysis.",
+        "outcome": "First petrochemical company in MENA with validated SBTi 1.5°C-aligned targets.",
+        "tags": ["SBTi", "Petrochemicals", "Scope 3", "Net Zero"]
+      }
+    ]
+  },
+  {
+    "id": "elena-volkov",
+    "name": "Elena Volkov",
+    "title": "ESG Reporting Manager",
+    "bio": "Operationalising ESG data infrastructure and ESRS-compliant disclosure workflows for European mid-cap and large-cap companies.",
+    "fullBio": "Elena is an ESG reporting specialist who builds the operational backbone of corporate sustainability reporting — from data governance frameworks and technology stack selection to audit-ready disclosure workflows. She has implemented ESG reporting systems for 25+ companies across the DACH region, reducing data collection cycles by an average of 45%. Elena is a GRI-Certified Practitioner, SASB FSA Level II holder, and active member of the German Sustainability Code working groups. She combines deep technical knowledge of ESRS requirements with practical implementation expertise.",
+    "location": "Frankfurt, Germany",
+    "region": "Europe",
+    "esgDomain": "ESG Reporting",
+    "experienceLevel": "Senior",
+    "skills": ["CSRD", "ESRS", "GRI Standards", "SASB", "Power BI", "SAP Sustainability", "Workiva", "Excel", "Data Governance", "Internal Controls"],
+    "frameworks": ["GRI", "SASB", "CSRD", "ISSB", "EU Taxonomy"],
+    "impactAreas": ["Mitigation", "Just Transition", "Circular Economy"],
+    "industries": ["Manufacturing", "Finance", "Real Estate"],
+    "featured": false,
+    "joinedDate": "2024-03-15",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=ElenaVolkov&backgroundColor=ede9fe",
+    "links": {
+      "linkedin": "https://linkedin.com/in/elena-volkov-esg",
+      "github": "https://github.com/elena-esg"
+    },
+    "experience": [
+      {
+        "role": "ESG Reporting Manager",
+        "organization": "Siemens AG",
+        "startYear": 2021,
+        "endYear": "Present",
+        "description": "Leading CSRD implementation and ESG data infrastructure for global operations across 90 countries."
+      },
+      {
+        "role": "Sustainability Reporting Specialist",
+        "organization": "KPMG Germany",
+        "startYear": 2018,
+        "endYear": 2021,
+        "description": "GRI and TCFD report assurance and gap analysis for DAX 40 companies."
+      },
+      {
+        "role": "ESG Analyst",
+        "organization": "ISS ESG",
+        "startYear": 2016,
+        "endYear": 2018,
+        "description": "ESG ratings research across European industrials and utilities sector."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Siemens ESRS Data Architecture",
+        "description": "Designed end-to-end ESRS data collection, validation, and disclosure system integrating SAP and Workiva for 90,000 data points.",
+        "outcome": "CSRD-ready reporting infrastructure deployed 18 months ahead of regulatory deadline.",
+        "tags": ["ESRS", "SAP", "Workiva", "Data Governance", "CSRD"]
+      },
+      {
+        "title": "EU Taxonomy Revenue Mapping",
+        "description": "Mapped 2,000+ product revenue lines to EU Taxonomy eligible activities across 6 environmental objectives.",
+        "outcome": "Taxonomy alignment ratio improved from 23% to 47% through activity reclassification.",
+        "tags": ["EU Taxonomy", "Revenue Mapping", "CSRD", "DNSH"]
+      }
+    ]
+  },
+  {
+    "id": "james-okafor",
+    "name": "James Okafor",
+    "title": "Biodiversity & Nature Analyst",
+    "bio": "Applying the TNFD LEAP framework, ecosystem services valuation, and nature-positive transition strategies for financial institutions and land users.",
+    "fullBio": "James is a pioneering nature risk analyst applying the Taskforce on Nature-related Financial Disclosures LEAP framework and ecosystem services economics to portfolio-level nature dependency and impact assessment. He has conducted LEAP assessments for financial institutions holding over $800bn in AUM across agriculture, forestry, and land use sectors. James contributed to the TNFD beta consultation process and advises the African Development Bank on nature-positive investment screening. He holds an MPhil in Conservation Science from the University of Cambridge.",
+    "location": "Nairobi, Kenya",
+    "region": "Middle East & Africa",
+    "esgDomain": "Nature & Biodiversity",
+    "experienceLevel": "Senior",
+    "skills": ["TNFD", "LEAP Framework", "Ecosystem Services", "ENCORE", "IBAT", "GIS", "QGIS", "Python", "Natural Capital Accounting", "SBTN"],
+    "frameworks": ["TNFD", "GRI", "TCFD", "PRI"],
+    "impactAreas": ["Biodiversity", "Water Security", "Just Transition"],
+    "industries": ["Finance", "Agriculture", "Public Sector"],
+    "featured": true,
+    "joinedDate": "2024-01-30",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=JamesOkafor&backgroundColor=dcfce7",
+    "links": {
+      "portfolio": "https://example.com/james-okafor",
+      "linkedin": "https://linkedin.com/in/james-okafor-nature",
+      "github": "https://github.com/james-okafor"
+    },
+    "experience": [
+      {
+        "role": "Nature Risk Lead",
+        "organization": "Pollination Group",
+        "startYear": 2021,
+        "endYear": "Present",
+        "description": "Nature-related risk advisory for global financial institutions; TNFD pilot participant."
+      },
+      {
+        "role": "Biodiversity & NbS Specialist",
+        "organization": "WWF International",
+        "startYear": 2017,
+        "endYear": 2021,
+        "description": "Nature-based solutions finance and corporate engagement across AFOLU sectors."
+      },
+      {
+        "role": "Conservation Analyst",
+        "organization": "The Nature Conservancy",
+        "startYear": 2015,
+        "endYear": 2017,
+        "description": "Biodiversity impact assessment and protected area financing in East Africa."
+      }
+    ],
+    "projects": [
+      {
+        "title": "TNFD LEAP Assessment — African Agriculture Fund",
+        "description": "First TNFD LEAP disclosure for a $1.2bn African agriculture fund covering nature dependencies across 200+ farm holdings.",
+        "outcome": "Nature risk hotspots identified in 3 countries; informed new biodiversity due diligence policy.",
+        "tags": ["TNFD", "LEAP", "Agriculture", "Africa", "Nature Risk"]
+      },
+      {
+        "title": "Watershed Ecosystem Services Valuation — Congo Basin",
+        "description": "Monetised watershed services of Congo Basin forests supporting downstream agricultural production in DRC.",
+        "outcome": "Natural capital value of $4.7bn/year used to structure PES scheme with national government.",
+        "tags": ["Natural Capital", "Ecosystem Services", "Congo Basin", "PES"]
+      }
+    ]
+  },
+  {
+    "id": "sophia-chen",
+    "name": "Sophia Chen",
+    "title": "Climate Tech Entrepreneur",
+    "bio": "Founder of a climate intelligence SaaS platform providing AI-driven Scope 3 supply chain emissions tracking for global manufacturers.",
+    "fullBio": "Sophia is the founder and CEO of CarbonThread, a climate intelligence startup that uses AI and supplier network analysis to automate Scope 3 Category 1-8 emissions tracking across complex global supply chains. The platform is used by 60+ enterprise customers across automotive, electronics, and FMCG sectors, tracking emissions from over 50,000 tier-1 and tier-2 suppliers. A former software engineer, Sophia pivoted to climate tech in 2019 and raised $12m Series A from leading climate investors. She is a Stanford Business School alum and World Economic Forum Technology Pioneer.",
+    "location": "San Francisco, USA",
+    "region": "North America",
+    "esgDomain": "Climate Tech",
+    "experienceLevel": "Executive",
+    "skills": ["Scope 3", "Supply Chain Emissions", "Python", "React", "AWS", "Product Strategy", "Fundraising", "GHG Protocol", "CSRD", "ISSB"],
+    "frameworks": ["GRI", "ISSB", "SBTi", "CSRD"],
+    "impactAreas": ["Mitigation", "Circular Economy"],
+    "industries": ["Technology", "Manufacturing", "Finance"],
+    "featured": true,
+    "joinedDate": "2024-02-01",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=SophiaChen&backgroundColor=e0f2fe",
+    "links": {
+      "portfolio": "https://example.com/sophia-chen",
+      "linkedin": "https://linkedin.com/in/sophia-chen-climatetech",
+      "github": "https://github.com/sophia-chen"
+    },
+    "experience": [
+      {
+        "role": "Founder & CEO",
+        "organization": "CarbonThread",
+        "startYear": 2020,
+        "endYear": "Present",
+        "description": "Building AI-native Scope 3 supply chain emissions tracking SaaS; $12m Series A raised."
+      },
+      {
+        "role": "Product Manager, Sustainability",
+        "organization": "Salesforce",
+        "startYear": 2019,
+        "endYear": 2020,
+        "description": "Led Salesforce Net Zero Cloud product development and enterprise go-to-market."
+      },
+      {
+        "role": "Senior Software Engineer",
+        "organization": "Google",
+        "startYear": 2015,
+        "endYear": 2019,
+        "description": "Google Cloud infrastructure engineering; Google Environmental Insights Explorer."
+      }
+    ],
+    "projects": [
+      {
+        "title": "CarbonThread — AI Scope 3 Platform",
+        "description": "Founded and scaled SaaS platform automating Scope 3 Category 1-8 tracking using AI supplier matching, invoice parsing, and spend-based modelling.",
+        "outcome": "60+ enterprise customers; 50,000+ suppliers tracked; $12m Series A raised.",
+        "tags": ["Scope 3", "AI", "SaaS", "Supply Chain", "Climate Tech"]
+      },
+      {
+        "title": "Automotive Scope 3 Cat. 11 Model",
+        "description": "ML model estimating use-phase emissions for 200,000+ vehicle variants using telematics and fleet data.",
+        "outcome": "Adopted by 3 major automakers for CSRD Scope 3 Cat. 11 reporting.",
+        "tags": ["Machine Learning", "Automotive", "Scope 3", "CSRD"]
+      }
+    ]
+  },
+  {
+    "id": "marco-ricci",
+    "name": "Marco Ricci",
+    "title": "Sustainable Infrastructure Engineer",
+    "bio": "Engineering net-zero ready infrastructure: low-carbon concrete, green hydrogen systems, and climate-resilient transport design for European megaprojects.",
+    "fullBio": "Marco is a sustainable infrastructure engineer specialising in decarbonising capital-intensive construction and infrastructure projects. He integrates whole-life carbon assessment, green material specifications, and climate resilience engineering into megaproject design for rail, road, ports, and energy infrastructure. Marco has delivered whole-life carbon studies for over €8bn of infrastructure projects and designed the first low-carbon concrete specification adopted by Italy's national rail network. He is a Chartered Engineer, CIBSE Low Carbon Consultant, and LEED AP BD+C certified.",
+    "location": "Milan, Italy",
+    "region": "Europe",
+    "esgDomain": "Sustainable Infrastructure",
+    "experienceLevel": "Senior",
+    "skills": ["Whole-Life Carbon", "EN 15978", "PAS 2080", "Low-Carbon Concrete", "Green Hydrogen", "Climate Resilience", "BIM", "AutoCAD", "Python", "LCA"],
+    "frameworks": ["GRI", "EU Taxonomy", "TCFD"],
+    "impactAreas": ["Mitigation", "Adaptation", "Circular Economy"],
+    "industries": ["Infrastructure", "Energy", "Public Sector"],
+    "featured": false,
+    "joinedDate": "2024-03-20",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=MarcoRicci&backgroundColor=fef3c7",
+    "links": {
+      "portfolio": "https://example.com/marco-ricci",
+      "linkedin": "https://linkedin.com/in/marco-ricci-sustainable"
+    },
+    "experience": [
+      {
+        "role": "Senior Sustainable Infrastructure Engineer",
+        "organization": "Arup",
+        "startYear": 2019,
+        "endYear": "Present",
+        "description": "Delivering net-zero infrastructure strategies for EU megaprojects; PAS 2080 carbon management plans."
+      },
+      {
+        "role": "Structural Engineer",
+        "organization": "Webuild Group",
+        "startYear": 2015,
+        "endYear": 2019,
+        "description": "Design of major infrastructure projects across Italy, Qatar, and Australia; early sustainability integration."
+      },
+      {
+        "role": "Graduate Engineer",
+        "organization": "Italferr (FS Group)",
+        "startYear": 2013,
+        "endYear": 2015,
+        "description": "Rail infrastructure design and environmental impact assessment for Italian high-speed rail network."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Genoa Port Green Hydrogen Terminal",
+        "description": "Engineering design of Italy's first green hydrogen import and distribution terminal, including electrolyser, storage, and pipeline systems.",
+        "outcome": "Terminal approved; 400MW electrolyser capacity; enables 1.2mt/yr green hydrogen imports from North Africa.",
+        "tags": ["Green Hydrogen", "Port Infrastructure", "Italy", "Energy Transition"]
+      },
+      {
+        "title": "Turin-Lyon Rail PAS 2080 Carbon Plan",
+        "description": "Whole-life carbon strategy for the €8.6bn Turin-Lyon cross-border rail project, covering embodied and operational carbon.",
+        "outcome": "Identified 28% embodied carbon reduction through low-carbon concrete and steel specifications.",
+        "tags": ["PAS 2080", "Rail", "Embodied Carbon", "Whole-Life Carbon"]
+      }
+    ]
+  },
+  {
+    "id": "rachel-kim",
+    "name": "Rachel Kim",
+    "title": "ESG Analyst — Financial Institutions",
+    "bio": "Helping banks and asset managers embed climate and ESG risk into credit frameworks, investment policies, and SFDR/EU Taxonomy disclosures.",
+    "fullBio": "Rachel advises global banks, insurers, and asset managers on mainstreaming ESG and climate risk into core financial processes — from credit risk appetite statements and green lending frameworks to SFDR PAI disclosures and EU Taxonomy product alignment. She has supported 18 financial institutions through their first TCFD disclosures and designed ESG integration frameworks adopted by institutions managing collectively over $2 trillion AUM. Rachel is a CFA Charterholder with the SASB FSA credential and a climate finance faculty member at the CFA Institute.",
+    "location": "New York, USA",
+    "region": "North America",
+    "esgDomain": "Sustainable Finance",
+    "experienceLevel": "Senior",
+    "skills": ["SFDR", "EU Taxonomy", "TCFD", "ESG Integration", "PCAF", "Financed Emissions", "MSCI ESG", "Bloomberg ESG", "CFA", "SASB"],
+    "frameworks": ["TCFD", "ISSB", "SASB", "EU Taxonomy", "PRI"],
+    "impactAreas": ["Mitigation", "Just Transition"],
+    "industries": ["Finance", "Real Estate", "Energy"],
+    "featured": false,
+    "joinedDate": "2024-04-01",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=RachelKim&backgroundColor=fce7f3",
+    "links": {
+      "portfolio": "https://example.com/rachel-kim",
+      "linkedin": "https://linkedin.com/in/rachel-kim-esg-finance"
+    },
+    "experience": [
+      {
+        "role": "Senior ESG Advisor — Financial Services",
+        "organization": "Sustainalytics (Morningstar)",
+        "startYear": 2020,
+        "endYear": "Present",
+        "description": "ESG integration and climate risk advisory for global banks and asset managers."
+      },
+      {
+        "role": "ESG Analyst — Fixed Income",
+        "organization": "BlackRock",
+        "startYear": 2017,
+        "endYear": 2020,
+        "description": "ESG integration into credit research and fixed income portfolio management."
+      },
+      {
+        "role": "Credit Risk Analyst",
+        "organization": "JP Morgan",
+        "startYear": 2014,
+        "endYear": 2017,
+        "description": "Corporate credit analysis across energy and utilities sector."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Global Bank SFDR PAI Disclosure Framework",
+        "description": "Designed SFDR Article 8 and 9 PAI data collection and disclosure framework for a €400bn AUM European asset manager.",
+        "outcome": "Full SFDR RTS compliance achieved; 23 PAIs disclosed across 150+ fund products.",
+        "tags": ["SFDR", "PAI", "EU Taxonomy", "Asset Management"]
+      },
+      {
+        "title": "PCAF Financed Emissions Inventory",
+        "description": "PCAF-aligned financed emissions calculation covering 6 asset classes for a $180bn US commercial bank.",
+        "outcome": "First published financed emissions inventory; used to set SBTi financial institution target.",
+        "tags": ["PCAF", "Financed Emissions", "Banking", "SBTi"]
+      }
+    ]
+  },
+  {
+    "id": "anita-patel",
+    "name": "Anita Patel",
+    "title": "Climate Risk Analyst — Maritime",
+    "bio": "Quantifying transition and physical climate risks for shipping companies, port authorities, and maritime finance institutions.",
+    "fullBio": "Anita is a specialist climate risk analyst focused on the maritime sector — one of the hardest-to-abate industries facing simultaneous transition risk from IMO decarbonisation regulations and physical risk from sea-level rise and extreme weather. She has built fleet-level climate risk scoring models for 5 major shipping banks and advised 3 port authorities on climate resilience master plans. Anita developed the first TCFD-aligned climate risk report for a FTSE 250 shipping company and co-authored IMO-UNCTAD guidance on maritime climate risk disclosure. She holds an MSc in Maritime Economics from the World Maritime University.",
+    "location": "Rotterdam, Netherlands",
+    "region": "Europe",
+    "esgDomain": "Climate Risk",
+    "experienceLevel": "Mid-Level",
+    "skills": ["TCFD", "Maritime Decarbonisation", "IMO 2050", "CII", "EEXI", "Physical Risk", "Python", "GIS", "Financial Modelling", "Scenario Analysis"],
+    "frameworks": ["TCFD", "ISSB", "GRI"],
+    "impactAreas": ["Mitigation", "Adaptation"],
+    "industries": ["Maritime", "Finance", "Infrastructure"],
+    "featured": false,
+    "joinedDate": "2024-03-10",
+    "image": "https://api.dicebear.com/7.x/personas/svg?seed=AnitaPatel&backgroundColor=d1fae5",
+    "links": {
+      "linkedin": "https://linkedin.com/in/anita-patel-maritime-climate",
+      "github": "https://github.com/anita-maritime"
+    },
+    "experience": [
+      {
+        "role": "Climate Risk Analyst",
+        "organization": "ABN AMRO Shipping Finance",
+        "startYear": 2022,
+        "endYear": "Present",
+        "description": "Embedding climate transition and physical risk into shipping credit assessments."
+      },
+      {
+        "role": "Sustainability Analyst",
+        "organization": "Lloyd's Register",
+        "startYear": 2020,
+        "endYear": 2022,
+        "description": "IMO decarbonisation compliance and EEXI/CII advisory for shipping fleet operators."
+      },
+      {
+        "role": "Port Planning Analyst",
+        "organization": "Port of Rotterdam Authority",
+        "startYear": 2018,
+        "endYear": 2020,
+        "description": "Climate adaptation planning and sea-level rise scenario analysis for Europe's largest port."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Shipping Portfolio Climate Risk Scoring Model",
+        "description": "Built Python-based climate risk scoring tool for a €12bn shipping loan portfolio covering CII compliance risk, fuel transition costs, and physical risk exposure.",
+        "outcome": "Tool embedded in ABN AMRO credit workflow; informed €500m in green shipping loan pricing.",
+        "tags": ["Maritime", "CII", "Python", "Climate Risk", "Banking"]
+      },
+      {
+        "title": "Port of Rotterdam Climate Resilience Plan",
+        "description": "TCFD-aligned climate resilience master plan covering sea-level rise, storm surge, and extreme heat risks across 40km of port infrastructure.",
+        "outcome": "€200m climate adaptation investment plan approved by port authority board.",
+        "tags": ["Port", "Physical Risk", "Adaptation", "TCFD", "Infrastructure"]
+      }
+    ]
+  }
+]
